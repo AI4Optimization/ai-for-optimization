@@ -4,7 +4,6 @@ This catalog separates research involving repository contributors from externall
 
 - [Research projects by repository contributors](#research-projects-by-repository-contributors)
 - [External optimization results](#external-optimization-results)
-- [Selected external AI mathematics results](#selected-external-ai-mathematics-results)
 - [Open-problem benchmark](#open-problems)
 
 ## Research projects by repository contributors
@@ -55,13 +54,6 @@ Externally authored optimization and related sampling research, including benchm
 | [Tight complexity of nonsmooth nonconvex stationarity](nonsmooth-nonconvex-stationarity/) | Lipschitz nonconvex optimization; randomized zero-respecting first-order algorithms | $\Theta(\Delta L^2/(\delta\epsilon^3))$ for Goldstein stationarity | External public preprint [(Kornowski, 2026)](https://arxiv.org/abs/2609.17780); AI-assisted proof; resolves a recorded open problem |
 | [Joint zeroth-order nonconvex lower bounds](zeroth-order-nonconvex-ball-lower-bound/) | Stochastic sample-function values; Zhang et al. bounded-ball/local-gap model and Xia--Yuan unrestricted-query model | $`\Omega(dL_0^2\Delta/(\delta\epsilon^3))`$ for Goldstein stationarity in each paper's parameter regime; the unrestricted result resolves the benchmark | Related bounded-domain preprint [(Zhang et al., 2026)](https://arxiv.org/abs/2610.00275v1); unrestricted resolution [(Xia and Yuan, 2026)](https://arxiv.org/abs/2610.19652) |
 | [High-accuracy particle sampling](accelerated-particle-sampling/) | Smooth strongly log-concave sampling; total-variation accuracy; supplied $`O(1)`$ Renyi warm start or known-minimizer Gaussian cold start | Proximal BPS: $`\widetilde O(\sqrt\kappa\,d^{1/4})`$ expected gradient queries from a warm start; windowed BPS and Zigzag cold-start bounds in project | Public preprints [(Chen et al., 2026)](https://arxiv.org/abs/2609.06905v1), [(Lu and Luo, 2026)](https://arxiv.org/abs/2607.28413v2); distinct AI disclosures recorded; proofs not independently audited |
-
-## Selected external AI mathematics results
-
-Selected external AI mathematics work on foundational optimization questions. These entries record the original authors' claims and any documented formalization scope, together with the repository's verification status.
-
-| Project | Setting | Bound | Status |
-| --- | --- | --- | --- |
 
 ## Open problems
 
