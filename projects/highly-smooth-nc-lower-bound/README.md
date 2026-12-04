@@ -6,6 +6,20 @@
 
 **Randomized $p=2$ follow-up.** [Zhang et al. (2026)](https://arxiv.org/abs/2610.00245) extend the sharp Hessian-Lipschitz lower bound from deterministic methods to arbitrary adaptive randomized first-order methods. Thus randomization does not improve the optimal $`\epsilon^{-7/4}`$ dependence in this oracle model.
 
+**Universal Heavy Ball extension; verified draft, cleanup needed.** An extension of this nested-chain construction to the nonconvex Universal Heavy Ball method. For $`\gamma\in[0,1]`$, an $L$-Lipschitz gradient, and a $γ$-Hölder continuous Hessian with constant $H$, it constructs one hard instance controlling the full Hessian-Hölder profile simultaneously over all exponents used by the method. The resulting gradient-query lower bound is
+
+```math
+\Omega\!\left(
+\min\left\{
+\frac{\Delta L}{\epsilon^2},
+\frac{\Delta\sqrt L\,H^{1/(2+2\gamma)}}
+{\epsilon^{(4+3\gamma)/(2+2\gamma)}}
+\right\}
+\right).
+```
+
+In the normalized regime $`L=H=\Delta=1`$, this is $`\Omega(\epsilon^{-(4+3\gamma)/(2+2\gamma)})`$, interpolating between $`\epsilon^{-2}`$ at $`\gamma=0`$ and $`\epsilon^{-7/4}`$ at $`\gamma=1`$. The draft's simultaneous profile argument addresses the method's infimum over smoothness exponents. Its statement remains a checked draft with cleanup needed; it is recorded here as an extension of the highly-smooth nested chain, not as a separate project or an independently audited theorem.
+
 This construction is a simpler nested-chain reformulation of the sharp lower-bound mechanism first discovered by Zhou in [*Sharp First-Order Lower Bounds for Higher-Order Smooth Nonconvex Optimization*](https://arxiv.org/abs/2606.05438). Zhou's work introduced the block-chain and first proved the sharp exponents. The present project does not claim priority for those exponents.
 
 ## AI use and provenance
@@ -137,5 +151,6 @@ These bounds apply to the paper's deterministic first-order and HVP-based algori
 - [Checked nested-chain proof and bilevel extension (arXiv:2511.22331)](https://arxiv.org/abs/2511.22331)
 - [First sharp block-chain lower bounds (arXiv:2606.05438)](https://arxiv.org/abs/2606.05438)
 - [Matching randomized Hessian-Lipschitz lower bound (Zhang et al., 2026; arXiv:2610.00245)](https://arxiv.org/abs/2610.00245)
+- [Marumo and Takeda, *Universal Heavy-Ball Method for Nonconvex Optimization under Hölder Continuous Hessians*](https://arxiv.org/abs/2303.01073)
 - Project bibliography: [`references.bib`](references.bib)
 

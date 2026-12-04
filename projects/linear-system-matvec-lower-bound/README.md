@@ -42,3 +42,7 @@ for reducing objective error by a relative factor $\epsilon$, where $\kappa$ in 
 
 - Ohad Shamir, [*A Simple Complexity Lower Bound for Solving $Ax=b$*](https://arxiv.org/abs/2609.10874), 2026.
 - Michał Dereziński, Ethan N. Epperly, and Raphael A. Meyer, *The Matrix-Vector Complexity of $Ax=b$*, COLT 2026, the earlier lower bound discussed in Shamir (2026).
+
+## Related result: strongly polynomial-time linear programming
+
+OpenAI's [*Strongly polynomial linear programming* (November 24, 2026)](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) gives a deterministic algorithm for linear programs with arbitrary real coefficients using a number of steps polynomial in the numbers of variables and constraints, answering Smale's ninth problem. This is a related result in linear algebra and optimization complexity, but it addresses general LPs in an arithmetic step-count model, not the matrix-vector oracle lower bound above. The same release includes [superpolynomial graph-diameter constructions](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf), refuting the polynomial Hirsch conjecture for bounded simple rational polytopes. The result is attributed to OpenAI; this repository has not independently audited its proof.
