@@ -29,7 +29,7 @@ A deterministic algorithm uses
 O\!\left(\frac{\log(n)\log(mn/\epsilon)}{\epsilon}\right)
 ```
 
-left/right matrix-vector queries, with $`\widetilde O(\operatorname{nnz}(A)/\epsilon)`$ arithmetic operations and a parallel implementation whose depth is $`\operatorname{polylog}(\operatorname{nnz}(A),1/\epsilon)/\epsilon`$.
+left/right matrix-vector queries, with $`\widetilde O(\mathrm{nnz}(A)/\epsilon)`$ arithmetic operations and a parallel implementation whose depth is $`\mathrm{polylog}(\mathrm{nnz}(A),1/\epsilon)/\epsilon`$. Here $`\mathrm{nnz}(A)`$ denotes the number of nonzero entries of $A$.
 
 Conversely, any deterministic algorithm using only these matrix-vector queries needs
 
@@ -37,7 +37,7 @@ Conversely, any deterministic algorithm using only these matrix-vector queries n
 \Omega\!\left(\frac{\log(1/\epsilon)}{\epsilon}\right)
 ```
 
-queries in the worst case for $`m=n=\operatorname{poly}(1/\epsilon)`$. Thus the deterministic oracle complexity is tight up to logarithmic factors. The upper bound also improves the error dependence of prior width-independent parallel solvers from $`1/\epsilon^2`$ to $`1/\epsilon`$, while retaining near-linear arithmetic work in the matrix sparsity and $`1/\epsilon`$.
+queries in the worst case for $`m=n=\mathrm{poly}(1/\epsilon)`$. Thus the deterministic oracle complexity is tight up to logarithmic factors. The upper bound also improves the error dependence of prior width-independent parallel solvers from $`1/\epsilon^2`$ to $`1/\epsilon`$, while retaining near-linear arithmetic work in the matrix sparsity and $`1/\epsilon`$.
 
 ## Technical overview
 
@@ -50,7 +50,7 @@ The paper includes an AI-methodology section and Lean formalization materials. T
 ## Limitations and scope
 
 - The lower bound is for deterministic algorithms and a matrix-vector oracle; it does not establish the corresponding randomized lower bound.
-- The stated lower-bound dimensions satisfy $`m=n=\operatorname{poly}(1/\epsilon)`$.
+- The stated lower-bound dimensions satisfy $`m=n=\mathrm{poly}(1/\epsilon)`$.
 - Query complexity and arithmetic work are distinct measures; the upper bound records both.
 - This result concerns packing/covering LPs, not strongly polynomial algorithms for arbitrary linear programs.
 
