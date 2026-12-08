@@ -31,4 +31,4 @@ The arXiv abstracts identify the methods and rates above. Chang He's blog PDF is
 
 - Chang He, [blog note (PDF)](https://chang6234.github.io/files/GD_7_4.pdf).
 - Chang He and Xiaotian Jiang, [Gradient Descent Achieves $O(\varepsilon^{-7/4})$ Convergence](https://arxiv.org/abs/2611.31917), 2026.
-- Yin Liu, Ziyang Zeng, and Junyu Zhang, [Near Optimal Pure Stepsize Adaptation Acceleration for Gradient Descent on Nonconvex Optimization*](https://arxiv.org/abs/2611.33931), 2026.
+- Yin Liu, Ziyang Zeng, and Junyu Zhang, [Near Optimal Pure Stepsize Adaptation Acceleration for Gradient Descent on Nonconvex Optimization](https://arxiv.org/abs/2611.33931), 2026.
