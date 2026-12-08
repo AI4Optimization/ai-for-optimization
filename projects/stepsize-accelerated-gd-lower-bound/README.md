@@ -69,10 +69,15 @@ Here a smaller exponent is a stronger lower bound. The best upper bounds reporte
 - The original Ma--Chen theorem concerns the last iterate and nonnegative, horizon-dependent schedules; later papers broaden the sign restriction and include anytime barriers.
 - Adaptive stepsizes, best-iterate guarantees, and the strongly convex setting require separate analysis.
 
+## Related nonconvex stepsize work
+
+Chang He's [blog note](https://chang6234.github.io/files/GD_7_4.pdf) and the concurrent preprint by Yin Liu, Ziyang Zeng, and Junyu Zhang, [*Near Optimal Pure Stepsize Adaptation Acceleration for Gradient Descent on Nonconvex Optimization*](https://arxiv.org/abs/2611.33931), study a distinct nonconvex setting. The preprint, submitted November 25, 2026, proposes Nonconvex Adaptively Clipped Chebyshev (NACC) gradient descent, retaining the vanilla GD update while adapting stepsizes. For nonconvex objectives with Lipschitz gradients and Hessians it reports near-optimal $`\widetilde O(\epsilon^{-7/4})`$ complexity; for the convex subclass it also reports $`\widetilde O(\epsilon^{-3/4})`$. This is related to the stepsize-only theme, but it is an algorithmic upper-bound result for nonconvex optimization, not a lower bound for the fixed-horizon smooth-convex schedule problem documented above. The relationship of Chang He's blog note to the preprint is recorded as related/concurrent material; no priority claim is made here.
+
 ## Provenance and references
 
 - **Original result:** Jianhao Ma and Yuxin Chen, [*A Lower Bound for Stepsize-Based Acceleration of Gradient Descent*](https://arxiv.org/abs/2608.10418), 2026.
 - **First subsequent improvement:** Yuhan Ye and Kaizhao Liu, [*Improved Gradient Descent Lower Bounds Beyond Nesterov*](https://arxiv.org/abs/2609.02855), 2026.
 - **Second subsequent improvement:** Minchan Jung, Hanseul Cho, and Chulhee Yun, [*Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent*](https://arxiv.org/abs/2609.04032), 2026.
+- **Related nonconvex stepsize work:** Chang He, [blog note (PDF)](https://chang6234.github.io/files/GD_7_4.pdf); concurrent related preprint by Yin Liu, Ziyang Zeng, and Junyu Zhang, [*Near Optimal Pure Stepsize Adaptation Acceleration for Gradient Descent on Nonconvex Optimization*](https://arxiv.org/abs/2611.33931), submitted November 25, 2026.
 - **Formal verification of the original proof:** [gd-lower-bound-lean](https://github.com/jianhaoma/gd-lower-bound-lean).
 - **AI systems used in the original work:** GPT-5.6 Sol Pro for the main proof and Codex for Lean 4 formalization, as reported by the authors.
