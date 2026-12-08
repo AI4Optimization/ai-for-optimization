@@ -6,6 +6,8 @@
 
 The earlier bounded-domain result by Haihan Zhang, Wendao Wu, Chenheng Zhang, Yanyi Li, Chunyuan Zheng, Cong Fang, Haoxuan Li, and Zhouchen Lin, [*Joint Lower Bounds for Zeroth-Order Nonconvex Optimization on Euclidean Balls*](https://arxiv.org/abs/2610.00275v1), remains useful related progress. Its local-gap and bounded-query formulation is recorded below, along with its author-disclosed AI assistance and verification limitations.
 
+**Constrained-case upper and lower bounds.** Gon Buzaglo and Guy Kornowski, [*Optimal Algorithms for Nonsmooth Nonconvex Stochastic Optimization with Constraints*](https://arxiv.org/abs/2610.13787), give projection-based and projection-free algorithms for stochastic nonsmooth nonconvex objectives over convex constraint sets. For $(\delta,\epsilon)$-Goldstein stationarity, their stochastic-gradient methods attain $`\widetilde O(\delta^{-1}\epsilon^{-3})`$, with matching lower bounds. Their zeroth-order methods attain $`\widetilde O(d\delta^{-1}\epsilon^{-3})`$, and a matching lower bound establishes optimal dependence on dimension $d$. The lower bound is phrased through the Frank--Wolfe gap and applies even to smooth objectives. This is specifically the constrained setting, with the constrained stationarity criterion; it is a distinct extension from the unconstrained ambient-Goldstein benchmark and the bounded-ball local-gap formulations above.
+
 The Zhang et al. paper obtains the requested joint dimension and accuracy dependence in a local-gap, bounded-query model. The benchmark is now resolved by Xia and Yuan's later full-space result; the two models and contributions are recorded separately here.
 
 ## Setting and oracle
@@ -102,5 +104,6 @@ The eight authors named above report reviewing and approving the mathematical cl
 - **Timeline:** arXiv records v1 as submitted on 2026-09-24. The benchmark page was first committed on 2026-09-05 ([repository commit](https://github.com/AI4Optimization/ai-for-optimization/commit/494330dc896cedce88ea0ea1960ee105951af40e)). The result postdates listing, but its different domain and gap assumptions prevent counting it as a solution of the original benchmark.
 - **Related bounded-domain manuscript:** [arXiv:2610.00275v1](https://arxiv.org/abs/2610.00275v1), [PDF](https://arxiv.org/pdf/2610.00275v1).
 - **Unrestricted resolution:** Xia and Yuan, [arXiv:2610.19652v2](https://arxiv.org/abs/2610.19652).
+- **Constrained stochastic upper and lower bounds:** Buzaglo and Kornowski, [arXiv:2610.13787](https://arxiv.org/abs/2610.13787).
 - **Comparison baseline:** [Kornowski and Shamir, JMLR 25(122), 2024](https://jmlr.org/papers/v25/23-1159.html), [arXiv full text](https://arxiv.org/html/2307.04504v3).
 - **Bibliography:** [references.bib](references.bib).
