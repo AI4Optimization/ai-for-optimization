@@ -52,3 +52,4 @@ The $O(LR^2/T^{3/2})$ randomized-boundary upper rate matches the exponent of tha
 - Chang He and Shuzhong Zhang, [*Heavy-Ball Method under Randomized Schedules*](https://arxiv.org/abs/2609.09743), 2026.
 - Jianhao Ma and Jingzhao Zhang, [*A Lower Bound for the Heavy-Ball Method on Smooth Convex Functions*](https://arxiv.org/abs/2609.08656), 2026.
 - [Repository record of the deterministic-schedule Heavy Ball lower bounds](../heavy-ball-logfree-lower-bound/).
+- [Orvieto's fixed-parameter heavy-ball bounds](../heavy-ball-verlet-energies/) for strongly convex objectives with higher regularity and a prescribed initial gap bound.

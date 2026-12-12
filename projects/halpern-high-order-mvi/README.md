@@ -24,6 +24,10 @@ The method uses an **inexact accelerated Halpern outer iteration**. A projected 
 
 The same research line's [short note, arXiv:2608.08463](https://arxiv.org/abs/2608.08463) introduced ATM and a large-step inexact Halpern method. It obtained $\widetilde O(T^{-p})$ for general monotone VIs, including $\widetilde O(T^{-2})$ for $p=2$. This was an intermediate improvement over the older general-MVI rate $O(T^{-(p+1)/2})$, but it was **not** the final optimal result. The new accelerated Halpern method improves the exponent to $(3p-1)/2$ and removes the logarithmic factor in the stated oracle rate.
 
+## Related work on unconstrained equations
+
+[Antonakopoulos and Wright](../second-order-monotone-equations/) implement the $`p=3`$ outer schedule with operator values and full Jacobians. For monotone equations on $`\mathbb R^n`$ with globally Lipschitz second derivative, they retain the $`O(T^{-4})`$ residual after $T$ outer iterations with logarithmic overhead in total queries. Their reflected queries can leave a constrained domain.
+
 ## AI use and provenance
 
 The new paper's AI-usage statement attributes the short note's intermediate $\widetilde O(T^{-p})$ result to a search using Apex Intelligence's system after the authors posed the problem there. It says subsequent multi-round interactions with ChatGPT 6 Astra led to the accelerated Halpern outer loop and optimal rate. The paper dates the discovery to September 9, 2026 and links the [public discussion](https://chatgpt.com/share/6aae8bce-dc34-83ee-807b-dec17139119a). The short note's own account describes earlier proof-search work with Claude Opus 4.6 and GPT 5.6 Sol, followed by human verification and cleanup; a [shared discussion](https://chatgpt.com/share/6a6c372c-6efc-83e8-a378-c6aa1ea3b527) records part of that earlier process. These disclosures refer to different stages and are not interchangeable.
