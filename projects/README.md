@@ -59,14 +59,15 @@ Externally authored optimization and related sampling research, including benchm
 
 ## Open problems
 
-This table tracks open research questions and recent benchmark resolutions.
+This table lists current open research questions.
 
 | Open problem | Setting | Target | Status |
 | --- | --- | --- | --- |
 | [Stochastic bandit convex optimization](../open-problems/bandit-convex-regret/) | Lipschitz losses; bandit feedback | Close $d^{4/3}$ versus $d^{3/2}$ regret gap | **Open; not solved by AI** |
-| [Exact-value zeroth-order smooth nonconvex optimization](../open-problems/zeroth-order-smooth-nonconvex/) | Smooth nonconvex; exact function values | $\Omega(d\epsilon^{-2})$ in the normalized setting | **Resolved** by [Xia and Yuan (2026), Theorem 2.3](https://arxiv.org/abs/2610.19652) |
 
 See [`open-problems/`](../open-problems/) for precise definitions, oracle models, solution criteria, known bounds, and references.
+
+The [exact-value zeroth-order smooth nonconvex lower-bound problem](../open-problems/zeroth-order-smooth-nonconvex/) is resolved by [Xia and Yuan (2026), Theorem 2.3](https://arxiv.org/abs/2610.19652). The result is recorded in the [joint zeroth-order project](zeroth-order-nonconvex-ball-lower-bound/).
 
 The [nonconvex--concave minimax problem](../open-problems/nonconvex-concave-minimax/) is now resolved for deterministic methods by the [project above](nc-c-minimax-tight-complexity/); its original problem page is retained as a historical record and also links to [related stochastic methods](../open-problems/nonconvex-concave-minimax/#related-stochastic-methods), whose scope and AI provenance are recorded separately.
 
