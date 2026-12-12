@@ -4,6 +4,10 @@
 
 **External public preprint.** Antonio Orvieto, [arXiv:2612.10227](https://arxiv.org/abs/2612.10227), v1 submitted December 7, 2026. [BibTeX](references.bib)
 
+## Bound
+
+For smooth strongly convex objectives with fixed parameters and bounded initial gap, the Verlet-energy analysis gives $`O(\kappa^{3/4})`$ gradients per gap halving under a Lipschitz Hessian. Under uniform analytic derivative bounds, the rate is $`O(\sqrt\kappa\log\kappa)`$, with a matching lower bound.
+
 ## Setting and oracle
 
 Let $`f\in C^2(\mathbb R^d)`$ satisfy $`\mu I\preceq\nabla^2 f(x)\preceq LI`$ everywhere, with $`0<\mu\le L`$. Write $`\kappa=L/\mu`$ and $`F(x)=f(x)-f(x_\star)`$ for the gap to the minimum. Given $`B>0`$, start anywhere with $`F(x_0)\le B`$ and zero initial velocity. Each iteration uses one gradient.

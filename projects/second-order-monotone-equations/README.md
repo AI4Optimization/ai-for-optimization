@@ -4,6 +4,10 @@
 
 **External public preprint.** Kimon Antonakopoulos and Stephen J. Wright, [arXiv:2612.10213](https://arxiv.org/abs/2612.10213), v1 submitted December 7, 2026. [BibTeX](references.bib)
 
+## Bound
+
+For an unconstrained monotone equation with Lipschitz second derivative, exact operator values and full Jacobians give residual $`O(HD^3/T^4)`$ after $T$ outer iterations. Operator, Jacobian, and linear-solve counts are each $`O(T\log(2+\kappa T))`$.
+
 ## Problem and oracle
 
 Find a zero of a monotone $`C^2`$ map $`A:\mathbb R^n\to\mathbb R^n`$. Assume a zero $`x^\star`$ exists and $`\partial^2 A`$ is globally $L$-Lipschitz in the induced bilinear norm, with $`L\ge 0`$. The Jacobian may be nonsymmetric. The algorithm can query exact values $`A(w)`$ and full Jacobians $`\partial A(w)`$ anywhere in $`\mathbb R^n`$. It has no tensor or exact proximal oracle.

@@ -12,6 +12,10 @@ The earlier bounded-domain result by Haihan Zhang, Wendao Wu, Chenheng Zhang, Ya
 
 The Zhang et al. paper obtains the requested joint dimension and accuracy dependence in a local-gap, bounded-query model. The benchmark is now resolved by Xia and Yuan's later full-space result; the two models and contributions are recorded separately here.
 
+## Exact-value smooth nonconvex lower bound
+
+Xia and Yuan (2026, Theorem 2.3) prove $`\Omega(dB/\epsilon^2)`$ exact-value queries for unrestricted randomized adaptive algorithms, where $`B=\min\{\Delta H,L_0^2\}`$, if $`\epsilon^2\le c_0B`$ and $`d\ge C(B/\epsilon^2)\log(2+B/\epsilon^2)`$. Taking $`H=L`$ and $`L_0=\sqrt{L\Delta}`$ gives $`B=L\Delta`$ and $`\Omega(dL\Delta/\epsilon^2)`$. The theorem resolves the repository's [exact-value smooth nonconvex open problem](../../open-problems/zeroth-order-smooth-nonconvex/). Its proof has not been independently audited here. [arXiv:2610.19652](https://arxiv.org/abs/2610.19652).
+
 ## Setting and oracle
 
 Let $`f(x)=\mathbb E_\xi F(x;\xi)`$, with sample functions defined on all of $`\mathbb R^d`$, $`\mathbb E|F(x_0;\xi)|<\infty`$, and sample-wise Lipschitz moduli satisfying
